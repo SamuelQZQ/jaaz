@@ -1,0 +1,21 @@
+# Pytest cache
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+.coverage
+htmlcov/
+.coverage.*
+
+# Test data
+test_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
